@@ -26,4 +26,4 @@
 Get the latest version of the monitor for your operating system by visiting the releases page:
 
 👉 **[Download from Releases](../../releases)**
-                                            
+                                             
